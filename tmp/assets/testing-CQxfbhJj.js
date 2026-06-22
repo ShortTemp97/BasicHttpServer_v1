@@ -1,0 +1,1 @@
+import{w as p}from"./with-props-Bd9Y2dwB.js";import{j as n}from"./jsx-runtime-C-_spy54.js";import{r as s}from"./chunk-IR6S3I6Y-CCWcwRwx.js";const l=t=>function(r){const[e,a]=s.useState(!1),i=s.useCallback(()=>{a(c=>!c)},[]);return n.jsx(t,{...r,isOn:e,toggle:i})},u=({isOn:t,toggle:o})=>n.jsx("button",{onClick:o,children:t?"ON":"OFF"}),x=p(l(u));export{x as default};

@@ -1,0 +1,296 @@
+2026-05-24 01:35:15 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:35:15 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:36:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:36:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:37:21 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:37:21 INFO  com.ot.testing.Testing.basicserver.config.ConfigCreator - Creating configuration file...
+2026-05-24 01:37:21 INFO  com.ot.testing.Testing.basicserver.config.ConfigCreator - Default config.json file is now created.
+2026-05-24 01:37:21 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:40:34 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:40:34 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:40:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:40:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:43:24 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:43:24 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 01:48:07 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:48:07 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\target\config.json
+2026-05-24 01:50:35 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:50:35 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added.
+2026-05-24 01:50:35 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 01:52:02 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 01:52:02 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 01:52:02 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 08:49:19 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 08:49:19 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 08:49:19 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 08:50:02 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 08:50:02 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 08:50:02 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 08:50:28 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 08:50:28 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 08:50:28 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:15:15 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:15:15 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:15:15 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:31:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:31:42 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:31:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:38:29 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:38:29 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:38:29 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:38:29 INFO  com.ot.testing.Testing.App - Configurations: Configurations: {Host: 0.0.0.0, Port: 2000, Threads: 8, WebRoot Directory: C:\Users\mabrar\Documents\publicfiles\Testing\tmp, Socket Timeout: 30000, Max Request Size: 1048576}
+2026-05-24 09:40:11 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:40:11 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:40:11 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:40:12 INFO  com.ot.testing.Testing.App - Configurations: Configurations: {Host: 0.0.0.0, Port: 2000, Threads: 8, WebRoot Directory: C:\Users\mabrar\Documents\publicfiles\Testing\tmp, Socket Timeout: 30000, Max Request Size: 1048576}
+2026-05-24 09:44:33 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:44:33 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:44:33 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:44:33 INFO  com.ot.testing.Testing.App - Configurations: Configurations: {Host: 0.0.0.0, Port: 2000, Threads: 8, WebRoot Directory: C:\Users\mabrar\Documents\publicfiles\Testing\tmp, Socket Timeout: 30000, Max Request Size: 1048576}
+2026-05-24 09:45:12 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:45:12 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:45:12 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:45:12 INFO  com.ot.testing.Testing.App - Configurations: Configurations: {Host: 0.0.0.0, Port: 2000, Threads: 8, WebRoot Directory: C:\Users\mabrar\Documents\publicfiles\Testing\tmp, Socket Timeout: 30000, Max Request Size: 1048576}
+2026-05-24 09:47:20 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:47:20 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:47:20 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:50:13 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:50:13 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:50:13 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:50:56 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:50:56 DEBUG com.ot.testing.Testing.basicserver.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:50:56 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:50:56 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:50:56 DEBUG com.ot.testing.Testing.basicserver.config.ConfigLoader - Reading config.json file. 
+2026-05-24 09:51:01 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 09:51:01 DEBUG com.ot.testing.Testing.basicserver.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:51:01 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 09:51:01 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 09:51:01 DEBUG com.ot.testing.Testing.basicserver.config.ConfigLoader - Reading config.json file. 
+2026-05-24 14:21:30 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 14:21:30 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 14:21:30 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 14:28:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 14:28:42 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 14:28:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 14:32:09 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 14:32:09 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 14:32:09 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 14:39:44 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 14:39:44 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 14:39:44 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 15:36:42 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server startup completed
+2026-05-24 15:36:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 15:36:52 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:36:52 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:64068
+2026-05-24 15:36:53 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:36:53 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:57072
+2026-05-24 15:36:58 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:36:58 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:52994
+2026-05-24 15:37:28 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:37:28 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:59505
+2026-05-24 15:37:41 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:37:41 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:54888
+2026-05-24 15:37:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:37:42 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:63781
+2026-05-24 15:37:47 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:37:47 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:60644
+2026-05-24 15:38:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:38:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:62611
+2026-05-24 15:39:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:39:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:51030
+2026-05-24 15:44:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:44:17 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:61149
+2026-05-24 15:47:47 INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 15:47:47 WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 15:47:47 INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 15:47:48 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 15:47:48 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 15:47:48 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 15:47:48 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server startup completed
+2026-05-24 15:48:28 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:48:28 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:55312
+2026-05-24 15:48:41 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:48:41 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:64643
+2026-05-24 15:51:10 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:51:10 INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:51083
+2026-05-24 15:54:02 [main] INFO  com.ot.testing.Testing.basicserver.config.ConfigResolver - Validating configuration file. 
+2026-05-24 15:54:02 [main] WARN  com.ot.testing.Testing.basicserver.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 15:54:02 [main] INFO  com.ot.testing.Testing.basicserver.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 15:54:02 [main] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 15:54:02 [main] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 15:54:02 [main] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Server startup completed
+2026-05-24 15:54:02 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 15:55:38 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:55:38 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:59601
+2026-05-24 15:55:39 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:55:39 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:65139
+2026-05-24 15:55:44 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:55:44 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:54721
+2026-05-24 15:56:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:56:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:65322
+2026-05-24 15:57:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 15:57:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:58960
+2026-05-24 16:02:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Start - User request received.
+2026-05-24 16:02:14 [server-acceptor] INFO  com.ot.testing.Testing.basicserver.core.ServerListener - Client connected from 127.0.0.1:57481
+2026-05-24 16:32:45 [main] [34mINFO [0;39m c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-24 16:32:45 [main] [31mWARN [0;39m c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 16:32:45 [main] [34mINFO [0;39m c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 16:32:45 [main] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 16:32:45 [main] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 16:32:45 [main] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-24 16:32:45 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 16:33:37 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:33:37 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59899
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 59899
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:33:37 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:33:38 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:33:38 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61990
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 61990
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:33:38 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:33:43 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:33:43 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57991
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 57991
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:33:43 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:34:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:34:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63794
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 63794
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:34:13 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:35:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:35:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57800
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 57800
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:35:13 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:40:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:40:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59505
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 59505
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:40:13 [http-worker-6] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:50:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 16:50:13 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60845
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 60845
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 16:50:13 [http-worker-7] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 18:00:44 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 18:00:44 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49804
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 49804
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 18:00:44 [http-worker-8] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 18:30:44 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 18:30:44 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:64132
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 64132
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 18:30:44 [http-worker-1] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 19:16:48 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 19:16:48 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59817
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 59817
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 19:16:48 [http-worker-2] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 19:46:48 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 19:46:48 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59269
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 59269
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 19:46:48 [http-worker-3] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 20:32:46 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 20:32:46 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51407
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 51407
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 20:32:46 [http-worker-4] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 21:02:47 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:02:47 [server-acceptor] [34mINFO [0;39m c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58189
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Client Connected
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Address: /127.0.0.1
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - Remote Port: 58189
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - C:\Users\mabrar\Documents\publicfiles\Testing\tmp
+2026-05-24 21:02:47 [http-worker-5] [34mINFO [0;39m c.o.t.T.b.core.HttpConnectionWorker - =================================
+2026-05-24 21:26:46 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-24 21:26:46 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 21:26:46 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 21:26:46 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 21:26:46 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 21:26:46 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-24 21:26:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 21:27:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:27:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63417
+2026-05-24 21:28:40 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-24 21:28:40 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 21:28:40 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 21:28:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 21:28:40 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 21:28:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-24 21:28:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 21:32:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:32:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55626
+2026-05-24 21:32:41 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:32:41 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55291
+2026-05-24 21:32:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:32:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50293
+2026-05-24 21:33:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:33:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54925
+2026-05-24 21:34:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:34:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:65334
+2026-05-24 21:37:57 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-24 21:37:57 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-24 21:37:57 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-24 21:37:58 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-24 21:37:58 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-24 21:37:58 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-24 21:37:58 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-24 21:38:04 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:38:04 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:64681
+2026-05-24 21:38:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:38:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61341
+2026-05-24 21:38:10 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:38:10 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60794
+2026-05-24 21:38:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:38:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51089
+2026-05-24 21:39:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:39:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52041
+2026-05-24 21:44:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-24 21:44:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59426

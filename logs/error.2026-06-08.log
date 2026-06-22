@@ -1,0 +1,69 @@
+2026-06-08 12:57:31 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 12:57:56 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:00:16 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:00:38 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:16:42 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 15:02:59 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 15:03:34 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 15:59:14 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /dummy/ (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:14 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:25 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:42 [http-worker-2] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 15:59:42 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:20:06 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:20:06 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:22:37 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:22:37 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:25:55 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:25:55 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:30:00 [http-worker-2] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:30:00 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)

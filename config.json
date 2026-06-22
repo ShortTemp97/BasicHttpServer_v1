@@ -1,0 +1,10 @@
+{
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}

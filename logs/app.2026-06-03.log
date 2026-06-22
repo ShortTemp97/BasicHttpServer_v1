@@ -1,0 +1,49 @@
+2026-06-03 16:24:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-03 16:24:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52333
+2026-06-03 16:24:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-03 16:24:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-03 16:24:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-03 16:24:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-349182531150400] Worker started
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-349182531150400] Starting HTTP parsing
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo.txt?name=Buddy&value=no%20values&details=demo%20details HTTP/1.1'
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Pasing Query Parameters from Request Target: ?name=Buddy&value=no%20values&details=demo%20details
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'name' and Value: 'Buddy' to request
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'details' and Value: 'demo details' to request
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'value' and Value: 'no values' to request
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo.txt, version=HTTP/1.1
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo.txt']
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  6edc6a61-be20-4d1a-8d0c-e9491baf7833
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------815702768089577726222793
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  494
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  494
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (494 bytes)
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 494 bytes from request body (total=494/494)
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-349182531150400] Parsed request method= 'POST' path= '/dummy/demo.txt' version= 'HTTP/1.1'
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo.txt' to prepare the user response
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo.txt' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo.txt'
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-03 16:24:06 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo.txt
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 494
+2026-06-03 16:24:06 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-349182531150400] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-349182531150400] Request completed in 43 ms
+2026-06-03 16:24:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2

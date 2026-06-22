@@ -1,0 +1,121 @@
+2026-05-28 00:03:34 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-28 00:03:34 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-28 00:03:34 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-28 00:03:35 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-28 00:03:35 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-28 00:03:35 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-28 00:03:35 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56399
+2026-05-28 00:04:20 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET / HTTP/1.1
+2026-05-28 00:04:20 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-28 00:04:20 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:04:20 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-28 00:04:20 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:04:20 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:04:20 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:04:20 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50550
+2026-05-28 00:04:20 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1
+2026-05-28 00:04:20 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-28 00:04:20 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:04:20 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-28 00:04:20 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:04:20 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:04:20 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:04:20 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:04:20 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59176
+2026-05-28 00:04:50 [http-worker-3] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-28 00:04:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:04:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-28 00:04:50 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:04:50 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:04:50 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:04:50 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59058
+2026-05-28 00:29:00 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET / HTTP/1.1
+2026-05-28 00:29:00 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-28 00:29:00 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:29:00 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-28 00:29:00 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:29:00 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:29:00 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:29:00 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62686
+2026-05-28 00:29:00 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1
+2026-05-28 00:29:00 [http-worker-5] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-28 00:29:00 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:29:00 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-28 00:29:00 [http-worker-5] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:29:00 [http-worker-5] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:29:00 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:29:00 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 00:29:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63431
+2026-05-28 00:29:30 [http-worker-6] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-28 00:29:30 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-28 00:29:30 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-28 00:29:30 [http-worker-6] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-28 00:29:30 [http-worker-6] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-28 00:29:30 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 00:29:30 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-6
+2026-05-28 21:47:15 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-28 21:47:15 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-28 21:47:15 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-28 21:47:16 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-28 21:47:16 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-28 21:47:16 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-28 21:47:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-28 21:50:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 21:50:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59017
+2026-05-28 21:50:46 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-28 21:50:47 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-28 21:50:47 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/' to prepare the user response
+2026-05-28 21:50:47 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 21:50:47 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-28 21:55:21 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-28 21:55:21 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-28 21:55:21 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-28 21:55:21 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-28 21:55:21 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-28 21:55:21 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-28 21:55:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-28 23:04:07 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 23:04:07 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63759
+2026-05-28 23:04:07 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-28 23:04:07 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-28 23:04:07 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/' to prepare the user response
+2026-05-28 23:04:07 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 23:04:07 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-28 23:05:36 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-28 23:05:36 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-28 23:05:36 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-28 23:05:36 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-28 23:05:36 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-28 23:05:36 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-28 23:05:36 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-28 23:08:38 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-28 23:08:38 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-28 23:08:38 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-28 23:08:39 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-28 23:08:39 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-28 23:08:39 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-28 23:08:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-28 23:09:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 23:09:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56429
+2026-05-28 23:09:17 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-28 23:09:17 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-28 23:09:17 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/' to prepare the user response
+2026-05-28 23:09:17 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 23:09:17 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-28 23:52:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-28 23:52:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56698
+2026-05-28 23:52:12 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST /abc HTTP/1.1
+2026-05-28 23:52:12 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /abc]
+2026-05-28 23:52:12 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/abc' to prepare the user response
+2026-05-28 23:52:12 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-28 23:52:12 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2

@@ -1,0 +1,13 @@
+2026-05-27 17:47:49 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-27 17:47:49 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-27 17:47:49 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-27 17:47:50 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-27 17:47:50 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-27 17:47:50 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-27 17:47:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-27 17:48:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-27 17:48:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53580
+2026-05-27 17:48:32 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-27 17:48:32 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-27 17:48:32 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-27 17:48:32 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1

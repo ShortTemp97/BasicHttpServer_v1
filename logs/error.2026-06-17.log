@@ -1,0 +1,141 @@
+2026-06-17 15:46:00 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-1556606165586800] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 15:47:14 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-1556679531219800] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 15:47:21 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-1556686681041500] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 15:56:25 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-1557230743673900] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 16:06:21 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1557825706166100] Unhandled exception while processing request
+java.lang.IllegalArgumentException: 'other' is different type of Path
+	at java.base/sun.nio.fs.WindowsPath.relativize(WindowsPath.java:416)
+	at java.base/sun.nio.fs.WindowsPath.relativize(WindowsPath.java:42)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PostRequestHandler.handleRequest(PostRequestHandler.java:85)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:141)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 16:15:19 [http-worker-1] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid request path. No such file exists at: \dummy\home\abc\1000, with ID: 1000
+2026-06-17 16:27:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1559091369687300] Failed to process the request.
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 16:56:42 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1560846971984100] Failed to process the request.
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.FileMetadata.docId()" because "metadata" is null
+	at com.ot.testing.Testing.basicserver.utils.MetadataService.findAndUpdateMetadataById(MetadataService.java:55)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PutRequestHandler.handleRequest(PutRequestHandler.java:76)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:146)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 16:59:46 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1561030507575300] Failed to process the request.
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.FileMetadata.docId()" because "metadata" is null
+	at com.ot.testing.Testing.basicserver.utils.MetadataService.findAndUpdateMetadataById(MetadataService.java:55)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PutRequestHandler.handleRequest(PutRequestHandler.java:76)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:146)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 17:03:42 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while processing request: PUT
+java.nio.file.AccessDeniedException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\abc\upload-c2ede41d-5d27-48c6-9e69-1bf8ccab6cad -> C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\abc\1001\upload-c2ede41d-5d27-48c6-9e69-1bf8ccab6cad
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.move(WindowsFileCopy.java:328)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.move(WindowsFileSystemProvider.java:291)
+	at java.base/java.nio.file.Files.move(Files.java:1431)
+	at com.ot.testing.Testing.basicserver.utils.FileStorage.updateFile(FileStorage.java:71)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PutRequestHandler.handleRequest(PutRequestHandler.java:81)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:146)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 17:10:56 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while processing request: PUT
+java.nio.file.AccessDeniedException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\abc\1001\upload-c2ede41d-5d27-48c6-9e69-1bf8ccab6cad -> C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\abc
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.move(WindowsFileCopy.java:328)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.move(WindowsFileSystemProvider.java:291)
+	at java.base/java.nio.file.Files.move(Files.java:1431)
+	at com.ot.testing.Testing.basicserver.utils.FileStorage.updateFile(FileStorage.java:71)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PutRequestHandler.handleRequest(PutRequestHandler.java:81)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:146)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 17:14:39 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while processing request: PUT
+java.nio.file.FileAlreadyExistsException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\abc\upload-c2ede41d-5d27-48c6-9e69-1bf8ccab6cad
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:87)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(WindowsFileSystemProvider.java:527)
+	at java.base/java.nio.file.Files.createDirectory(Files.java:700)
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Files.java:808)
+	at java.base/java.nio.file.Files.createDirectories(Files.java:753)
+	at com.ot.testing.Testing.basicserver.utils.FileStorage.updateFile(FileStorage.java:67)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PutRequestHandler.handleRequest(PutRequestHandler.java:81)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:146)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 17:16:41 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1562045530319700] Failed to process the request.
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-17 17:17:15 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-1562081035062500] Failed to process the request.
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:57)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

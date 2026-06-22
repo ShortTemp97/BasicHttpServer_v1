@@ -1,0 +1,1 @@
+import{o}from"./chunk-IR6S3I6Y-CCWcwRwx.js";import{l as e}from"./session.service-BPvJhNFQ.js";const c=()=>[{title:"New React Router App"},{name:"description",content:"Welcome to React Router!"}];async function i({request:t}){return console.log("at logout",t),e(t)}async function a({request:t}){return o("/login")}export{i as clientAction,a as clientLoader,c as meta};

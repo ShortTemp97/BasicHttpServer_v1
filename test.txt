@@ -1,0 +1,13 @@
+Java looks for files in the current working directory. Generally, this is the directory you were 
+in when you typed java program_name to start running the program. You can open a file in a 
+different directory by passing a full or relative path to the file from the current working 
+directory. For example, to read the file /etc/hosts no matter which directory is current, you can 
+do this: 
+FileInputStream fis = new FileInputStream("/etc/hosts"); 
+Notice that this code depends on Unix-style pathnames. It is not guaranteed to work on 
+Windows or the Mac, though it might; some runtime environments like Apple's Macintosh 
+Runtime for Java include extra code to translate from Unix-style filenames to the native style. 
+If the file you're trying to read does not exist when the FileInputStream object is 
+constructed, a FileNotFoundException (a subclass of java.io.IOException) is thrown. If 
+for some other reason a file cannot be read—for example, the current process does not have 
+read permission for the file—some other kind of IOException is thrown. 

@@ -1,0 +1,14 @@
+2026-06-15 11:05:22 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-1366947571991400] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "java.util.List.size()" because "fileMetadata" is null
+	at com.ot.testing.Testing.basicserver.utils.MetadataService.findDuplicates(MetadataService.java:29)
+	at com.ot.testing.Testing.basicserver.utils.QueryParamsValidator.validateDuplicates(QueryParamsValidator.java:26)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.PostRequestHandler.handleRequest(PostRequestHandler.java:57)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:138)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-15 11:07:52 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not request path found: /.well-known/appspecific/com.chrome.devtools.json (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-15 11:08:23 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)

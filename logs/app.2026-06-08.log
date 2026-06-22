@@ -1,0 +1,1522 @@
+2026-06-08 12:57:05 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 12:57:05 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 12:57:05 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 12:57:05 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 12:57:05 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 12:57:05 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 12:57:06 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 12:57:06 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 12:57:06 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 12:57:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 12:57:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 12:57:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 12:57:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63942
+2026-06-08 12:57:30 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 12:57:30 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 12:57:30 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 12:57:30 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Worker started
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Starting HTTP parsing
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  9b16675e-6025-46c0-8c75-f1626c7379ae
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 12:57:30 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 12:57:30 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 12:57:31 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 12:57:31 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 12:57:31 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 12:57:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768831126771300] Request completed in 737 ms
+2026-06-08 12:57:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 12:57:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 12:57:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53260
+2026-06-08 12:57:56 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 12:57:56 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-08 12:57:56 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 12:57:56 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Worker started
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Starting HTTP parsing
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  1856e57c-6551-4ba0-92f6-9b076e39fdff
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 12:57:56 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 12:57:56 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-768857526483300] Request completed in 26 ms
+2026-06-08 12:57:56 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-08 12:58:36 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 12:58:36 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 12:58:36 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 12:58:36 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 12:58:36 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 12:58:36 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 12:58:37 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 12:58:37 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 12:58:37 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 12:58:37 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 12:58:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 13:00:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 13:00:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:64637
+2026-06-08 13:00:16 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 13:00:16 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 13:00:16 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 13:00:16 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Worker started
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Starting HTTP parsing
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  ffc82ef5-7546-48eb-bc54-28a7f4ae1170
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 13:00:16 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 13:00:16 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-768996819576200] Request completed in 91 ms
+2026-06-08 13:00:16 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 13:00:38 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 13:00:38 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53848
+2026-06-08 13:00:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 13:00:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-08 13:00:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 13:00:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Worker started
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Starting HTTP parsing
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  d3165a9e-9c26-4d7f-b5fb-21649dfb1be0
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 13:00:38 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 13:00:38 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-769019242159600] Request completed in 20 ms
+2026-06-08 13:00:38 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-08 13:16:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 13:16:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61696
+2026-06-08 13:16:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 13:16:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 2
+2026-06-08 13:16:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 13:16:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-3
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Worker started
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Starting HTTP parsing
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  07044ff7-3edc-4fe2-956c-9799e00ba3af
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 13:16:42 [http-worker-3] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 13:16:42 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-769982919081000] Request completed in 5 ms
+2026-06-08 13:16:42 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-06-08 14:40:48 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 14:40:48 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 14:40:48 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 14:40:48 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 14:40:48 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 14:40:48 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 14:40:48 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 14:40:48 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 14:40:48 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 14:40:48 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 14:40:48 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:02:41 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 15:02:41 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:02:41 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 15:02:41 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:02:41 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 15:02:41 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 15:02:41 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 15:02:41 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 15:02:41 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 15:02:41 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 15:02:41 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:02:59 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:02:59 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61460
+2026-06-08 15:02:59 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:02:59 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 15:02:59 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:02:59 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Worker started
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Starting HTTP parsing
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  05bfb8dd-7e37-418b-9398-e82836737668
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 15:02:59 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 15:02:59 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776360250568200] Request completed in 108 ms
+2026-06-08 15:02:59 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 15:03:24 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 15:03:24 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:03:24 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 15:03:24 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:03:24 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 15:03:24 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 15:03:25 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 15:03:25 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 15:03:25 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 15:03:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 15:03:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:03:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:03:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51146
+2026-06-08 15:03:33 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:03:33 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 15:03:33 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:03:33 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Worker started
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Starting HTTP parsing
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/demo HTTP/1.1'
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/demo, version=HTTP/1.1
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/demo']
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  374c8dee-6845-4b10-8b17-1c22e09ade92
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Parsed request method= 'POST' path= '/dummy/demo' version= 'HTTP/1.1'
+2026-06-08 15:03:33 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/demo' to prepare the user response
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/demo' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo'
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-1 - configuration:
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@70014c6a
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProvider.............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProviderClassName....none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - driverClassName.................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:postgresql://localhost:5432/FilesManager
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................2
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-1"
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - username........................"root"
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2026-06-08 15:03:33 [http-worker-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-08 15:03:33 [http-worker-1] DEBUG c.z.hikari.util.DriverDataSource - Loaded driver with class name org.postgresql.Driver for jdbcUrl=jdbc:postgresql://localhost:5432/FilesManager
+2026-06-08 15:03:33 [http-worker-1] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (3438d835-5ace-4c9b-901a-86ce43a6f395)
+2026-06-08 15:03:34 [http-worker-1] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (3438d835-5ace-4c9b-901a-86ce43a6f395)
+2026-06-08 15:03:34 [http-worker-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@e0d9e9a
+2026-06-08 15:03:34 [http-worker-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-08 15:03:34 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\demo
+2026-06-08 15:03:34 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 15:03:34 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-08 15:03:34 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-776394236093400] Request completed in 813 ms
+2026-06-08 15:03:34 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 15:03:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=1/10, idle=0/2, active=1, waiting=0)
+2026-06-08 15:03:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=1/10, idle=0/2, active=1, waiting=0)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (e5800406-4fdc-4ff3-a157-a006c79d2647)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (e5800406-4fdc-4ff3-a157-a006c79d2647)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6f3d4f4f
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=2/10, idle=1/2, active=1, waiting=0)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (6f03c499-1e15-411e-a2e4-54402a70fca5)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (6f03c499-1e15-411e-a2e4-54402a70fca5)
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@65c5243f
+2026-06-08 15:03:34 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:04:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:04:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:04:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:04:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:04:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:04:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:05:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:05:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:05:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:05:17 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@6f3d4f4f is alive
+2026-06-08 15:05:26 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:05:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:05:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:05:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:06:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:06:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:06:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:06:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:06:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:06:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:06:59 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@6f3d4f4f is alive
+2026-06-08 15:07:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:07:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:07:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:07:18 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:07:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:07:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:07:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:08:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:08:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:08:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:08:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:08:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:08:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:08:42 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@6f3d4f4f is alive
+2026-06-08 15:09:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:09:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:09:04 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:09:10 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m26s23ms651µs600ns).
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@6f3d4f4f is alive
+2026-06-08 15:28:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:29:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:29:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:29:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:29:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:29:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:29:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:30:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:30:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:30:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:30:13 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@6f3d4f4f is alive
+2026-06-08 15:30:22 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:30:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:30:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:30:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:30:37 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection org.postgresql.jdbc.PgConnection@6f3d4f4f: (connection has passed maxLifetime)
+2026-06-08 15:30:37 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (4f2ac80a-28d2-453e-931c-d5648ffecd17)
+2026-06-08 15:30:37 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (4f2ac80a-28d2-453e-931c-d5648ffecd17)
+2026-06-08 15:30:37 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1e443562
+2026-06-08 15:31:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:31:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:31:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:31:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:31:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:31:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:32:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:32:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:32:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:32:14 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@65c5243f is alive
+2026-06-08 15:32:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:32:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:32:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:32:33 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection org.postgresql.jdbc.PgConnection@65c5243f: (connection has passed maxLifetime)
+2026-06-08 15:32:33 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (b22a324b-9380-4e21-b5e7-13a30fa07e28)
+2026-06-08 15:32:33 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (b22a324b-9380-4e21-b5e7-13a30fa07e28)
+2026-06-08 15:32:33 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2b310a62
+2026-06-08 15:32:34 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:33:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:33:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:33:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:33:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:33:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:33:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:34:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:34:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:34:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:34:22 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:34:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:34:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:34:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:34:32 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:35:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:35:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:35:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:35:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:35:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:35:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:36:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:36:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:36:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:36:11 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:36:29 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:36:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:36:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:36:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:37:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:37:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:37:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:37:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:37:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:37:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:37:59 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:38:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:38:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:38:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:38:27 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:38:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:38:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:38:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:39:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:39:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:39:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:39:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:39:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:39:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:39:48 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:40:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:40:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:40:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:40:25 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:40:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:40:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:40:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:41:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:41:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:41:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:41:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:41:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:41:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:41:36 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:42:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:42:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:42:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:42:22 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:42:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:42:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:42:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:43:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:43:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:43:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:43:25 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:43:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:43:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:43:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:44:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:44:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:44:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:44:20 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:44:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:44:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:44:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:45:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:45:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:45:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:45:13 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:45:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:45:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:45:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:46:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:46:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:46:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:46:17 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:46:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:46:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:46:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:47:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:47:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:47:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:47:02 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:47:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:47:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:47:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:48:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:48:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:48:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:48:15 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:48:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:48:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:48:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:48:51 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:49:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:49:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:49:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:49:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:49:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:49:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:50:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:50:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:50:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:50:12 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:50:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:50:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:50:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:50:39 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:51:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:51:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:51:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:51:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:51:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:51:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:52:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:52:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:52:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:52:10 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:52:28 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:52:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:52:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:52:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:53:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:53:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:53:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:53:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:53:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:53:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:54:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:54:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:54:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:54:08 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:54:16 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:54:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:54:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:54:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:55:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:55:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:55:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:55:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:55:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:55:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:56:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:56:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:56:00 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:56:05 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@2b310a62 is alive
+2026-06-08 15:56:05 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection org.postgresql.jdbc.PgConnection@1e443562 is alive
+2026-06-08 15:56:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:56:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:56:30 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:57:01 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:57:01 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  cleanup stats (total=3/10, idle=2/2, active=1, waiting=0)
+2026-06-08 15:57:01 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-06-08 15:58:49 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 15:58:49 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:58:49 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 15:58:49 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 15:58:49 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 15:58:49 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 15:58:49 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 15:58:49 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 15:58:49 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 15:58:49 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 15:58:49 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:13 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:13 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:65228
+2026-06-08 15:59:13 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:13 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 15:59:13 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:13 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:13 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 15:59:13 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779734774392500] Worker started
+2026-06-08 15:59:13 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779734774392500] Starting HTTP parsing
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/ HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/, version=HTTP/1.1
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/']
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> upgrade-insecure-requests:  1
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  none
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  navigate
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-user:  ?1
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  document
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 17 HTTP headers
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779734774392500] Parsed request method= 'GET' path= '/dummy/' version= 'HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/' to prepare the user response
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy' is directory
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\index.html
+2026-06-08 15:59:14 [http-worker-1] WARN  c.o.t.T.b.R.GetRequestHandler - File not found: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy (SPA fallback: null)
+2026-06-08 15:59:14 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779734774392500] Request failed with status=CLIENT_ERROR_404_NOT_FOUND reason=Not Found: Not Found: /dummy/
+2026-06-08 15:59:14 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /dummy/ (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:14 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779734774392500] Request completed in 46 ms
+2026-06-08 15:59:14 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62030
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Worker started
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Starting HTTP parsing
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /favicon.ico HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/favicon.ico, version=HTTP/1.1
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/favicon.ico']
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  image
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Parsed request method= 'GET' path= '/favicon.ico' version= 'HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/favicon.ico' to prepare the user response
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/favicon.ico' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Response prepared status=200
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Writing response status=200 bodySize=39374
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:14 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Response sent successfully
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779734997183600] Request completed in 10 ms
+2026-06-08 15:59:14 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55529
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 2
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-3
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-779735230397500] Worker started
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-779735230397500] Starting HTTP parsing
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/.well-known/appspecific/com.chrome.devtools.json, version=HTTP/1.1
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/.well-known/appspecific/com.chrome.devtools.json']
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  empty
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 11 HTTP headers
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-779735230397500] Parsed request method= 'GET' path= '/.well-known/appspecific/com.chrome.devtools.json' version= 'HTTP/1.1'
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/.well-known/appspecific/com.chrome.devtools.json' to prepare the user response
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/.well-known/appspecific/com.chrome.devtools.json' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json'
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: null
+2026-06-08 15:59:14 [http-worker-3] WARN  c.o.t.T.b.R.GetRequestHandler - File not found: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json (SPA fallback: null)
+2026-06-08 15:59:14 [http-worker-3] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-779735230397500] Request failed with status=CLIENT_ERROR_404_NOT_FOUND reason=Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-06-08 15:59:14 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:14 [http-worker-3] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-779735230397500] Request completed in 8 ms
+2026-06-08 15:59:14 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58960
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 3
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:14 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:14 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-4
+2026-06-08 15:59:14 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Worker started
+2026-06-08 15:59:14 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Starting HTTP parsing
+2026-06-08 15:59:14 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home HTTP/1.1'
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home, version=HTTP/1.1
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home']
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> upgrade-insecure-requests:  1
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  none
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  navigate
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-user:  ?1
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  document
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 17 HTTP headers
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Parsed request method= 'GET' path= '/dummy/home' version= 'HTTP/1.1'
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home' to prepare the user response
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home'
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Response prepared status=301
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Writing response status=301 bodySize=0
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:24 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Response sent successfully
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-779735240455800] Request completed in 10277 ms
+2026-06-08 15:59:24 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54370
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 4
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-5
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Worker started
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Starting HTTP parsing
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/ HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/, version=HTTP/1.1
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/']
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> upgrade-insecure-requests:  1
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  none
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  navigate
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-user:  ?1
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  document
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 17 HTTP headers
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Parsed request method= 'GET' path= '/dummy/home/' version= 'HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/' to prepare the user response
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home'
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home' is directory
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Response prepared status=200
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Writing response status=200 bodySize=437
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:25 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Response sent successfully
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-779745838615000] Request completed in 20 ms
+2026-06-08 15:59:25 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50430
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 5
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-6
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Worker started
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Starting HTTP parsing
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/style.css HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/style.css, version=HTTP/1.1
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/style.css']
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/css,*/*;q=0.1
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  style
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Parsed request method= 'GET' path= '/dummy/home/style.css' version= 'HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/style.css' to prepare the user response
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/style.css' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Response prepared status=200
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Writing response status=200 bodySize=1342
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:25 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Response sent successfully
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-779746103884900] Request completed in 17 ms
+2026-06-08 15:59:25 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-6
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62264
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 6
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-7
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Worker started
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57949
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Starting HTTP parsing
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 1, Queue: 0, Completed: 6
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/script.js HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/script.js, version=HTTP/1.1
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-8
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/script.js']
+2026-06-08 15:59:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61213
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-8-779746232466800] Worker started
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 2, Queue: 0, Completed: 6
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-8-779746232466800] Starting HTTP parsing
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:25 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Worker started
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Starting HTTP parsing
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/.well-known/appspecific/com.chrome.devtools.json, version=HTTP/1.1
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/.well-known/appspecific/com.chrome.devtools.json']
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  script
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  empty
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Parsed request method= 'GET' path= '/dummy/home/script.js' version= 'HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/script.js' to prepare the user response
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/script.js' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 11 HTTP headers
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-8-779746232466800] Parsed request method= 'GET' path= '/.well-known/appspecific/com.chrome.devtools.json' version= 'HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/.well-known/appspecific/com.chrome.devtools.json' to prepare the user response
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/.well-known/appspecific/com.chrome.devtools.json' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json'
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: null
+2026-06-08 15:59:25 [http-worker-8] WARN  c.o.t.T.b.R.GetRequestHandler - File not found: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json (SPA fallback: null)
+2026-06-08 15:59:25 [http-worker-8] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-8-779746232466800] Request failed with status=CLIENT_ERROR_404_NOT_FOUND reason=Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-06-08 15:59:25 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Not Found: Not Found: /.well-known/appspecific/com.chrome.devtools.json (status=CLIENT_ERROR_404_NOT_FOUND)
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Response prepared status=200
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Writing response status=200 bodySize=64
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:25 [http-worker-7] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Response sent successfully
+2026-06-08 15:59:25 [http-worker-8] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-7-779746229760600] Request completed in 25 ms
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-8-779746232466800] Request completed in 22 ms
+2026-06-08 15:59:25 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-8
+2026-06-08 15:59:25 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-7
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /favicon.ico HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/favicon.ico, version=HTTP/1.1
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/favicon.ico']
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  image
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Parsed request method= 'GET' path= '/favicon.ico' version= 'HTTP/1.1'
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/favicon.ico' to prepare the user response
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/favicon.ico' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Response prepared status=200
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Writing response status=200 bodySize=39374
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:25 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Response sent successfully
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-779746235376000] Request completed in 38 ms
+2026-06-08 15:59:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 15:59:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 15:59:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60627
+2026-06-08 15:59:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 15:59:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 9
+2026-06-08 15:59:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 15:59:42 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779763559402700] Worker started
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779763559402700] Starting HTTP parsing
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/home/index.html HTTP/1.1'
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/home/index.html, version=HTTP/1.1
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/home/index.html']
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  5fdf6505-0112-4537-b37b-28c2a5c77aef
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779763559402700] Parsed request method= 'POST' path= '/dummy/home/index.html' version= 'HTTP/1.1'
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/index.html' to prepare the user response
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/index.html' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html'
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 15:59:42 [http-worker-2] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 15:59:42 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779763559402700] Request failed with status=CLIENT_ERROR_403_FORBIDDEN reason=Forbidden: Filename: 'index.html' already exists.
+2026-06-08 15:59:42 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 15:59:42 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-779763559402700] Request completed in 8 ms
+2026-06-08 15:59:42 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-08 16:18:54 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 16:18:54 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:18:54 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 16:18:54 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:18:54 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 16:18:54 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 16:18:55 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 16:18:55 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 16:18:55 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 16:18:55 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 16:18:55 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:20:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 16:20:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61024
+2026-06-08 16:20:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 16:20:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 16:20:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 16:20:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-780987532601200] Worker started
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-780987532601200] Starting HTTP parsing
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/home/index.html HTTP/1.1'
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/home/index.html, version=HTTP/1.1
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/home/index.html']
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  8462dc4e-e562-405c-b158-1627fdd2d002
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-780987532601200] Parsed request method= 'POST' path= '/dummy/home/index.html' version= 'HTTP/1.1'
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/index.html' to prepare the user response
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/index.html' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html'
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 16:20:06 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:20:06 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-780987532601200] Request failed with status=CLIENT_ERROR_403_FORBIDDEN reason=Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:20:06 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response headers:
+HTTP/1.1 403 Forbidden
+Server: SimpleJavaServer/1.0
+Cache-Control: no-cache
+Connection: close
+Content-Length: 67
+Date: Mon, 8 Jun 2026 10:50:06 GMT
+Content-Type: text/plain; charset=utf-8
+
+
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response body:
+Error: Forbidden: Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:20:06 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-780987532601200] Request completed in 48 ms
+2026-06-08 16:20:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 16:22:30 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 16:22:30 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:22:30 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 16:22:30 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:22:30 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 16:22:30 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 16:22:30 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 16:22:30 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 16:22:30 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 16:22:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 16:22:30 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:22:37 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 16:22:37 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59380
+2026-06-08 16:22:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 16:22:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 16:22:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 16:22:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781138265724900] Worker started
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781138265724900] Starting HTTP parsing
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/home/index.html HTTP/1.1'
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/home/index.html, version=HTTP/1.1
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/home/index.html']
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  4badf6f8-ab8d-447a-9dc4-0544f16b90d5
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781138265724900] Parsed request method= 'POST' path= '/dummy/home/index.html' version= 'HTTP/1.1'
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/index.html' to prepare the user response
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/index.html' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html'
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 16:22:37 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:22:37 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781138265724900] Request failed with status=CLIENT_ERROR_403_FORBIDDEN reason=Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:22:37 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response headers:
+HTTP/1.1 403 Forbidden
+Server: SimpleJavaServer/1.0
+Cache-Control: no-cache
+Connection: close
+Content-Length: 49
+Date: Mon, 8 Jun 2026 10:52:37 GMT
+Content-Type: text/plain; charset=utf-8
+
+
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response body:
+Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:22:37 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781138265724900] Request completed in 62 ms
+2026-06-08 16:22:37 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 16:25:53 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-08 16:25:53 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:25:53 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-08 16:25:53 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-08 16:25:53 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-08 16:25:53 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-08 16:25:53 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-08 16:25:53 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-08 16:25:53 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-08 16:25:53 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-08 16:25:53 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:25:55 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 16:25:55 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63868
+2026-06-08 16:25:55 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 16:25:55 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-08 16:25:55 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 16:25:55 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781335957840800] Worker started
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781335957840800] Starting HTTP parsing
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/home/index.html HTTP/1.1'
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/home/index.html, version=HTTP/1.1
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/home/index.html']
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  98376b30-af2d-49a7-9c7d-1005591529c9
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781335957840800] Parsed request method= 'POST' path= '/dummy/home/index.html' version= 'HTTP/1.1'
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/index.html' to prepare the user response
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/index.html' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html'
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 16:25:55 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:25:55 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781335957840800] Request failed with status=CLIENT_ERROR_403_FORBIDDEN reason=Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:25:55 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response headers:
+HTTP/1.1 403 Forbidden
+Server: SimpleJavaServer/1.0
+Cache-Control: no-cache
+Connection: close
+Content-Length: 56
+Date: Mon, 8 Jun 2026 10:55:55 GMT
+Content-Type: text/plain; charset=utf-8
+
+
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response body:
+Error: Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:25:55 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-781335957840800] Request completed in 44 ms
+2026-06-08 16:25:55 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-08 16:30:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-08 16:30:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58804
+2026-06-08 16:30:00 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-08 16:30:00 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-08 16:30:00 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-08 16:30:00 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-781581092640700] Worker started
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-781581092640700] Starting HTTP parsing
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy/home/index.html HTTP/1.1'
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy/home/index.html, version=HTTP/1.1
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy/home/index.html']
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  text/plain
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  20003249-6a72-41c2-956d-372d2d8ab760
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  35
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  35
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (35 bytes)
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 35 bytes from request body (total=35/35)
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-781581092640700] Parsed request method= 'POST' path= '/dummy/home/index.html' version= 'HTTP/1.1'
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/index.html' to prepare the user response
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/index.html' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html'
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 35
+2026-06-08 16:30:00 [http-worker-2] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-08 16:30:00 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-781581092640700] Request failed with status=CLIENT_ERROR_403_FORBIDDEN reason=Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:30:00 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response headers:
+HTTP/1.1 403 Forbidden
+Server: SimpleJavaServer/1.0
+Cache-Control: no-cache
+Connection: close
+Content-Length: 56
+Date: Mon, 8 Jun 2026 11:00:00 GMT
+Content-Type: text/plain; charset=utf-8
+
+
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Response body:
+Error: Forbidden: Filename: 'index.html' already exists.
+2026-06-08 16:30:00 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-781581092640700] Request completed in 13 ms
+2026-06-08 16:30:00 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2

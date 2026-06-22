@@ -1,0 +1,629 @@
+2026-05-26 01:31:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 01:31:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52595
+2026-05-26 01:31:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 01:31:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55110
+2026-05-26 01:31:39 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 01:31:39 [http-worker-7] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:18:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:18:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51030
+2026-05-26 08:18:39 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:18:39 [http-worker-8] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:65414
+2026-05-26 08:18:40 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:18:40 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55763
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:18:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49825
+2026-05-26 08:18:40 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:18:40 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53272
+2026-05-26 08:22:17 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:22:17 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61815
+2026-05-26 08:22:17 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:22:17 [http-worker-5] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:22:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62290
+2026-05-26 08:24:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:24:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63467
+2026-05-26 08:24:17 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-26 08:24:17 [http-worker-7] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 08:24:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 08:24:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51099
+2026-05-26 10:08:32 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 10:08:32 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 10:08:32 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 10:08:33 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 10:08:33 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 10:08:33 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 10:08:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 10:09:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54829
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:40 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:40 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:40 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 10:09:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55811
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:50 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:50 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:50 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 10:09:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60333
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:50 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:50 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:50 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 10:09:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55785
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:51 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:51 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:51 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-05-26 10:09:51 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:51 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56892
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:51 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:51 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:51 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-05-26 10:09:52 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:52 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52595
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:56 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:56 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:56 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-6
+2026-05-26 10:09:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60193
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:57 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:57 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:09:57 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-7
+2026-05-26 10:09:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:09:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53205
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:27 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:27 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:27 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-8
+2026-05-26 10:10:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:10:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61004
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:27 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:27 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:27 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 10:10:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:10:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:65331
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:41 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:41 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:41 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 10:10:41 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:10:41 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:64778
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:41 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:41 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:10:41 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 10:10:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:10:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63909
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:26)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:12 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:11:12 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:11:12 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-05-26 10:11:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:11:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54643
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:42 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:11:42 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:11:42 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-05-26 10:11:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:11:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55763
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:26)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:12:12 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:12:12 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:12:12 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-6
+2026-05-26 10:14:22 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 10:14:22 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 10:14:22 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 10:14:23 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 10:14:23 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 10:14:23 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 10:14:23 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59628
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:15:19 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:15:19 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:15:19 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:15:19 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 10:15:19 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53104
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:15:19 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:15:19 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:15:19 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:15:19 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 10:15:19 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:15:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52045
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:27)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:15:49 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:15:49 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:15:49 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:15:49 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 10:15:49 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:19:11 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 10:19:11 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 10:19:11 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 10:19:11 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 10:19:11 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 10:19:11 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 10:19:11 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60555
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:22:05 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:22:05 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:22:05 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:22:05 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 10:22:05 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49249
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:22:05 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:22:05 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:22:05 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:22:05 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 10:22:05 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 10:22:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56360
+2026-05-26 10:22:35 [http-worker-3] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-26 10:22:35 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:35 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 10:22:35 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 10:22:35 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 10:22:35 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 10:22:35 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 10:22:35 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Request Socket is now closed.
+2026-05-26 11:23:58 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 11:23:58 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 11:23:58 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 11:23:59 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 11:23:59 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 11:23:59 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 11:23:59 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55765
+2026-05-26 11:24:30 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET / HTTP/1.1
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 11:24:30 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 11:24:30 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 11:24:30 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 11:24:30 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 11:24:30 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53046
+2026-05-26 11:24:30 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 11:24:30 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 11:24:30 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 11:24:30 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 11:24:30 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 11:24:30 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 11:24:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54456
+2026-05-26 11:25:00 [http-worker-3] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-26 11:25:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:25:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 11:25:00 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 11:25:00 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 11:25:00 [http-worker-3] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 11:25:00 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 11:25:00 [http-worker-3] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 12:10:08 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 12:10:08 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 12:10:08 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 12:10:09 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 12:10:09 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 12:10:09 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 12:10:09 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53128
+2026-05-26 12:11:30 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET / HTTP/1.1
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:11:30 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 12:11:30 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 12:11:30 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 12:11:30 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:11:30 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49998
+2026-05-26 12:11:30 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:11:30 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 12:11:30 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 12:11:30 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 12:11:30 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:11:30 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:11:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49815
+2026-05-26 12:12:00 [http-worker-3] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-26 12:12:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:12:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 12:12:00 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 12:12:00 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 12:12:00 [http-worker-3] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 12:12:00 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:12:00 [http-worker-3] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-05-26 12:13:01 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:13:01 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61079
+2026-05-26 12:13:01 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: GET / HTTP/1.1
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:13:01 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 12:13:01 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 12:13:01 [http-worker-4] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-05-26 12:13:01 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:13:01 [http-worker-4] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-05-26 12:13:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:13:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56967
+2026-05-26 12:13:30 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 12:13:30 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 12:13:30 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:13:30 [http-worker-5] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-05-26 12:33:59 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 12:33:59 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 12:33:59 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 12:34:00 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 12:34:00 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 12:34:00 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 12:34:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 12:34:29 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:34:29 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63401
+2026-05-26 12:34:29 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 12:34:29 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 12:34:29 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:34:29 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 12:37:48 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 12:37:48 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 12:37:48 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 12:37:48 [main] ERROR c.o.t.T.b.core.ServerListener - Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:577)
+	at java.base/sun.nio.ch.Net.bind(Net.java:566)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+	at com.ot.testing.Testing.basicserver.core.ServerListener.start(ServerListener.java:44)
+	at com.ot.testing.Testing.App.main(App.java:114)
+2026-05-26 12:37:56 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 12:37:56 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 12:37:56 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 12:37:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 12:37:56 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 12:37:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 12:37:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 12:38:52 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:38:52 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55522
+2026-05-26 12:38:52 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 12:38:52 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 12:38:52 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:38:52 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 12:57:09 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 12:57:09 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61642
+2026-05-26 12:57:09 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 12:57:09 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 12:57:09 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 12:57:09 [http-worker-2] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-05-26 12:59:21 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 12:59:21 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 12:59:21 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 12:59:21 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 12:59:21 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 12:59:21 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 12:59:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 13:00:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 13:00:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52137
+2026-05-26 13:00:00 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 13:00:00 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 13:00:00 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 13:00:00 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 13:20:27 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 13:20:27 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 13:20:27 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 13:20:27 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 13:20:27 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 13:20:27 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 13:20:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 13:21:04 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 13:21:04 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63553
+2026-05-26 13:21:04 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 13:21:04 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 13:21:04 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Failed to convert the Content-Length value to number:  391
+2026-05-26 13:21:04 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 13:21:04 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 13:23:36 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 13:23:36 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 13:23:36 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 13:23:36 [main] ERROR c.o.t.T.b.core.ServerListener - Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:577)
+	at java.base/sun.nio.ch.Net.bind(Net.java:566)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+	at com.ot.testing.Testing.basicserver.core.ServerListener.start(ServerListener.java:44)
+	at com.ot.testing.Testing.App.main(App.java:114)
+2026-05-26 13:23:45 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-26 13:23:45 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-26 13:23:45 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-26 13:23:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-26 13:23:45 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-26 13:23:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-26 13:23:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-26 13:24:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-26 13:24:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57292
+2026-05-26 13:24:21 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: POST / HTTP/1.1
+2026-05-26 13:24:21 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully [POST /]
+2026-05-26 13:24:51 [http-worker-1] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-05-26 13:24:51 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 13:24:51 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 13:24:51 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-26 13:24:51 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Sending Error response to the end user.
+2026-05-26 13:24:51 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-05-26 13:24:51 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Closing connection. 
+2026-05-26 13:24:51 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1

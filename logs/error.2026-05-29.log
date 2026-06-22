@@ -1,0 +1,377 @@
+2026-05-29 16:24:09 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:24:09 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:25:09 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:25:09 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:26:56 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:26:56 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:27:57 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:27:57 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:32:57 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:32:57 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:39:18 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:39:18 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:40:18 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:40:18 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:42:01 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:42:01 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:49:00 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:49:00 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:54:05 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:54:05 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 16:57:36 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 16:57:36 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:22:48 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:22:48 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:23:48 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:23:48 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:28:49 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:28:49 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:38:49 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:38:49 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:41:48 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:41:48 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:42:48 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:42:48 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:47:49 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:47:49 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:52:15 [http-worker-4] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:15 [http-worker-5] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:17 [http-worker-6] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:17 [http-worker-7] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:22 [http-worker-8] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:22 [http-worker-1] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:52 [http-worker-2] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:52:53 [http-worker-3] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:53:23 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:53:23 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:53:53 [http-worker-5] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:54:23 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:54:23 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 17:58:53 [http-worker-7] ERROR c.o.t.T.b.R.GetRequestHandler - Invalid file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\client\demo' request
+2026-05-29 17:59:24 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 17:59:24 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:08:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:08:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:09:52 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:09:52 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:14:52 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:14:52 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:22:37 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:22:37 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:32:37 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:32:37 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:51:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:51:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:52:20 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:52:20 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:54:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:54:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 18:56:09 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 18:56:09 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 19:43:55 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 19:43:55 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 19:44:55 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 19:44:55 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 19:49:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 19:49:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 19:59:56 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 19:59:56 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 20:51:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 20:51:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Bad Request: Request line is empty (status=CLIENT_ERROR_400_BAD_REQUEST)
+2026-05-29 20:51:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method)
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54)
+	at java.base/sun.nio.ch.NioSocketImpl.tryWrite(NioSocketImpl.java:394)
+	at java.base/sun.nio.ch.NioSocketImpl.implWrite(NioSocketImpl.java:410)
+	at java.base/sun.nio.ch.NioSocketImpl.write(NioSocketImpl.java:440)
+	at java.base/sun.nio.ch.NioSocketImpl$2.write(NioSocketImpl.java:819)
+	at java.base/java.net.Socket$SocketOutputStream.write(Socket.java:1195)
+	at java.base/java.io.OutputStream.write(OutputStream.java:124)
+	at com.ot.testing.Testing.basicserver.pojo.HttpWriteResponse.write(HttpWriteResponse.java:30)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 21:44:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 21:44:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Bad Request: Request line is empty (status=CLIENT_ERROR_400_BAD_REQUEST)
+2026-05-29 21:44:20 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method)
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54)
+	at java.base/sun.nio.ch.NioSocketImpl.tryWrite(NioSocketImpl.java:394)
+	at java.base/sun.nio.ch.NioSocketImpl.implWrite(NioSocketImpl.java:410)
+	at java.base/sun.nio.ch.NioSocketImpl.write(NioSocketImpl.java:440)
+	at java.base/sun.nio.ch.NioSocketImpl$2.write(NioSocketImpl.java:819)
+	at java.base/java.net.Socket$SocketOutputStream.write(Socket.java:1195)
+	at java.base/java.io.OutputStream.write(OutputStream.java:124)
+	at com.ot.testing.Testing.basicserver.pojo.HttpWriteResponse.write(HttpWriteResponse.java:30)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 21:45:17 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 21:45:17 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 21:46:37 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 21:46:37 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 23:28:06 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\root-Co-UgyKK.css\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:06 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\entry.client-Be0dibqP.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\manifest-4fd04a79.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:06 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:06 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\chunk-4WY6JWTD-D7nRa-Za.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:06 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\index-m7q-36qf.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:06 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\root-D49G_ohV.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:06 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:06 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\react-redux-DTVhNJML.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\store.redux-BoEoWDDC.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\utils.context-qE5f5odO.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\redux-toolkit.modern-DlJuk-RY.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\authUserData.slice-A2j_xvKK.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\assets\basicAuth.slice-CfCcLwtk.js\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:28:07 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - I/O failure while handling request
+java.nio.file.NoSuchFileException: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json\client\index.html
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.Files.readAllBytes(Files.java:3281)
+	at com.ot.testing.Testing.basicserver.RequestHandlers.GetRequestHandler.handleRequest(GetRequestHandler.java:77)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:116)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:45)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-29 23:28:07 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:28:07 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to serve request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-29 23:39:23 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:39:23 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 23:44:25 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:44:25 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 23:45:25 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:45:25 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 23:49:10 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:49:10 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-29 23:50:42 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-29 23:50:42 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)

@@ -1,0 +1,18 @@
+2026-06-09 14:49:14 [http-worker-1] ERROR c.o.t.T.b.R.PostRequestHandler - Filename: 'index.html' already exists. Try with different name
+2026-06-09 14:49:14 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Forbidden: Filename: 'index.html' already exists. (status=CLIENT_ERROR_403_FORBIDDEN)
+2026-06-09 14:49:58 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-861988314992300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-09 15:43:20 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-865189972787700] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

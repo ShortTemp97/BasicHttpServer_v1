@@ -1,0 +1,1 @@
+import{w as r}from"./with-props-Bd9Y2dwB.js";import{j as o}from"./jsx-runtime-C-_spy54.js";import"./chunk-IR6S3I6Y-CCWcwRwx.js";const s=r(function({loaderData:e}){return o.jsx(o.Fragment,{children:"Work demo"})});export{s as default};

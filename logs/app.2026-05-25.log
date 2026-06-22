@@ -1,0 +1,297 @@
+2026-05-25 10:04:40 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 10:04:40 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 10:04:40 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 10:04:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 10:04:40 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 10:04:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 10:04:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 10:06:09 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:06:09 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61456
+2026-05-25 10:08:17 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 10:08:17 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 10:08:17 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 10:08:17 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 10:08:17 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 10:08:17 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 10:08:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 10:08:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:08:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49770
+2026-05-25 10:08:34 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:08:34 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:64063
+2026-05-25 10:08:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:08:39 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56733
+2026-05-25 10:09:10 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:10 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58744
+2026-05-25 10:09:29 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:29 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:49770
+2026-05-25 10:09:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63435
+2026-05-25 10:09:41 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 10:09:41 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 10:09:41 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 10:09:42 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 10:09:42 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 10:09:42 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 10:09:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 10:09:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50068
+2026-05-25 10:09:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59428
+2026-05-25 10:09:51 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:09:51 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55936
+2026-05-25 10:10:11 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 10:10:11 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 10:10:11 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 10:10:11 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 10:10:11 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 10:10:11 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 10:10:11 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 10:10:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:10:21 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56335
+2026-05-25 10:10:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:10:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59548
+2026-05-25 10:11:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:11:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61698
+2026-05-25 10:16:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:16:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61616
+2026-05-25 10:23:40 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 10:23:40 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 10:23:40 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 10:23:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 10:23:40 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 10:23:40 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 10:23:40 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 10:24:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:24:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61711
+2026-05-25 10:47:49 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:47:49 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58613
+2026-05-25 10:57:49 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 10:57:49 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53278
+2026-05-25 11:03:00 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 11:03:00 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 11:03:00 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 11:03:00 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 11:03:00 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 11:03:00 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 11:03:00 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 11:03:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:03:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58477
+2026-05-25 11:03:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:03:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57908
+2026-05-25 11:04:03 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:04:03 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62211
+2026-05-25 11:04:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:04:16 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51798
+2026-05-25 11:04:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:04:46 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61904
+2026-05-25 11:45:33 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 11:45:33 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 11:45:33 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 11:45:33 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 11:45:33 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 11:45:33 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 11:45:33 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 11:45:53 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:45:53 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62593
+2026-05-25 11:45:53 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:45:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:45:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58181
+2026-05-25 11:45:54 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:45:59 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:45:59 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53444
+2026-05-25 11:45:59 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:46:24 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:46:24 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54091
+2026-05-25 11:46:24 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:46:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:46:32 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58294
+2026-05-25 11:46:32 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:47:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:47:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50264
+2026-05-25 11:47:02 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:48:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:48:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58423
+2026-05-25 11:48:02 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:41)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-25 11:48:45 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 11:48:45 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 11:48:45 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 11:48:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 11:48:45 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 11:48:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 11:48:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 11:49:13 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:13 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56960
+2026-05-25 11:49:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:14 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53031
+2026-05-25 11:49:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:19 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63455
+2026-05-25 11:49:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55273
+2026-05-25 11:49:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59714
+2026-05-25 11:49:36 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:36 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54752
+2026-05-25 11:49:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:49:42 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56078
+2026-05-25 11:50:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:50:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52781
+2026-05-25 11:51:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:51:12 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58352
+2026-05-25 11:51:22 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 11:51:22 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 11:51:22 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 11:51:23 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 11:51:23 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 11:51:23 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 11:51:23 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 11:51:48 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:51:48 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63172
+2026-05-25 11:51:48 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 11:51:48 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 11:53:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:53:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51854
+2026-05-25 11:53:06 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 11:53:06 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 11:56:55 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 11:56:55 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 11:56:55 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 11:56:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 11:56:56 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 11:56:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 11:56:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 11:57:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:57:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53137
+2026-05-25 11:57:05 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 11:57:05 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 11:57:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 11:57:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62441
+2026-05-25 11:57:05 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 11:57:05 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:02:24 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 12:02:24 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 12:02:24 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 12:02:25 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-05-25 12:02:25 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-05-25 12:02:25 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55300
+2026-05-25 12:02:25 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:02:25 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50854
+2026-05-25 12:02:25 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:02:25 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:02:25 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57713
+2026-05-25 12:02:25 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:02:25 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:26 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-05-25 12:03:26 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-05-25 12:03:26 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-25 12:03:26 [main] ERROR c.o.t.T.b.core.ServerListener - Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:577)
+	at java.base/sun.nio.ch.Net.bind(Net.java:566)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+	at com.ot.testing.Testing.basicserver.core.ServerListener.start(ServerListener.java:44)
+	at com.ot.testing.Testing.App.main(App.java:114)
+2026-05-25 12:03:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60278
+2026-05-25 12:03:50 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:50 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:50 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:63646
+2026-05-25 12:03:50 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:50 [http-worker-5] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61514
+2026-05-25 12:03:54 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:54 [http-worker-6] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:58144
+2026-05-25 12:03:54 [http-worker-7] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:54 [http-worker-7] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56843
+2026-05-25 12:03:56 [http-worker-8] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:56 [http-worker-8] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:57 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60259
+2026-05-25 12:03:57 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:57 [http-worker-1] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:58 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:58 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:62988
+2026-05-25 12:03:58 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:58 [http-worker-2] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 12:03:58 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 12:03:58 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54668
+2026-05-25 12:03:58 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 12:03:58 [http-worker-3] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 13:25:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 13:25:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59458
+2026-05-25 13:25:30 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 13:25:30 [http-worker-4] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 
+2026-05-25 13:25:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-05-25 13:25:30 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51323
+2026-05-25 13:25:30 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request.
+2026-05-25 13:25:30 [http-worker-5] INFO  c.o.t.T.b.p.HttpWriteErrorResponse - Preparing the Error response. 

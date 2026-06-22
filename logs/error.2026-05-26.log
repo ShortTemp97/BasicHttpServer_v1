@@ -1,0 +1,302 @@
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:40 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:50 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:50 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:51 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:51 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:56 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:09:57 [http-worker-7] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:27 [http-worker-8] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:27 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:41 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:10:41 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:26)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:11:12 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:11:42 [http-worker-5] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:26)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:12:12 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Failed to send error response
+java.net.SocketException: Socket is closed
+	at java.base/java.net.Socket.getOutputStream(Socket.java:1157)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:44)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:19 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:19 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.SimpleHttpParser - Internal Server Error. {}
+java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at com.ot.testing.Testing.basicserver.core.SimpleHttpParser.parse(SimpleHttpParser.java:27)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:38)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:15:49 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Internal Server Error: Failed to parse request (status=SERVER_ERROR_500_INTERNAL_SERVER_ERROR)
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:05 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method: GET
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:05 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 10:22:35 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 10:22:35 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:24:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:24:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 11:25:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 11:25:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:11:30 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:11:30 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:12:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:12:00 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.SimpleHttpParser - Unsupported request method received: GET
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 12:13:01 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Method Not Allowed: 'GET' is not supported by Server.  (status=CLIENT_ERROR_405_METHOD_NOT_ALLOWED)
+2026-05-26 12:37:48 [main] ERROR c.o.t.T.b.core.ServerListener - Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:577)
+	at java.base/sun.nio.ch.Net.bind(Net.java:566)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+	at com.ot.testing.Testing.basicserver.core.ServerListener.start(ServerListener.java:44)
+	at com.ot.testing.Testing.App.main(App.java:114)
+2026-05-26 13:21:04 [http-worker-1] ERROR c.o.t.T.b.core.SimpleHttpParser - Failed to convert the Content-Length value to number:  391
+2026-05-26 13:23:36 [main] ERROR c.o.t.T.b.core.ServerListener - Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:577)
+	at java.base/sun.nio.ch.Net.bind(Net.java:566)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+	at com.ot.testing.Testing.basicserver.core.ServerListener.start(ServerListener.java:44)
+	at com.ot.testing.Testing.App.main(App.java:114)
+2026-05-26 13:24:51 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Invalid HTTP request. Preparing for error response.
+2026-05-26 13:24:51 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)

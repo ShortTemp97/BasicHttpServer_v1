@@ -1,0 +1,6 @@
+2026-05-23 14:29:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Validating configurations
+2026-05-23 14:29:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Configuration File: config.json, Path: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-23 14:29:51 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Reading config.json from: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-23 14:31:08 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Validating configurations
+2026-05-23 14:31:08 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Configuration File: config.json, Path: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-05-23 14:31:08 INFO  com.ot.testing.Testing.basicserver.config.ConfigurationManager - Reading config.json from: C:\Users\mabrar\Documents\publicfiles\Testing\config.json

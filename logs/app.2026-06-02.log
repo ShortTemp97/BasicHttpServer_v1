@@ -1,0 +1,1086 @@
+2026-06-02 12:28:55 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 12:28:55 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:28:55 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 12:28:55 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:28:55 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 12:28:55 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 12:28:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 12:28:56 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 12:28:56 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 12:28:56 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 12:28:56 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:43 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:43 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50430
+2026-06-02 12:29:43 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:43 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 12:29:43 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:43 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Worker started
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Starting HTTP parsing
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/ HTTP/1.1'
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/, version=HTTP/1.1
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/']
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> upgrade-insecure-requests:  1
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  none
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  navigate
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-user:  ?1
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  document
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 17 HTTP headers
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Parsed request method= 'GET' path= '/dummy/home/' version= 'HTTP/1.1'
+2026-06-02 12:29:43 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/' to prepare the user response
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home'
+2026-06-02 12:29:43 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:55035
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 1, Queue: 0, Completed: 0
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Worker started
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Starting HTTP parsing
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home' is directory
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-02 12:29:44 [http-worker-1] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-02 12:29:44 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Response prepared status=200
+2026-06-02 12:29:44 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Writing response status=200 bodySize=437
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:29:44 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:29:44 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Response sent successfully
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248720053024700] Request completed in 268 ms
+2026-06-02 12:29:44 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/style.css HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/style.css, version=HTTP/1.1
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/style.css']
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/css,*/*;q=0.1
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  style
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Parsed request method= 'GET' path= '/dummy/home/style.css' version= 'HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/style.css' to prepare the user response
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/style.css' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Response prepared status=200
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Writing response status=200 bodySize=1342
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:29:44 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Response sent successfully
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248720309466700] Request completed in 82 ms
+2026-06-02 12:29:44 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:65246
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 2
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-3
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Worker started
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57965
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Starting HTTP parsing
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 1, Queue: 0, Completed: 2
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/script.js HTTP/1.1'
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/script.js, version=HTTP/1.1
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-4
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248720682841400] Worker started
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248720682841400] Starting HTTP parsing
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/script.js']
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/.well-known/appspecific/com.chrome.devtools.json, version=HTTP/1.1
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/.well-known/appspecific/com.chrome.devtools.json']
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  script
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  empty
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Parsed request method= 'GET' path= '/dummy/home/script.js' version= 'HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/script.js' to prepare the user response
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 11 HTTP headers
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/script.js' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248720682841400] Parsed request method= 'GET' path= '/.well-known/appspecific/com.chrome.devtools.json' version= 'HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/.well-known/appspecific/com.chrome.devtools.json' to prepare the user response
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/.well-known/appspecific/com.chrome.devtools.json' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json'
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: null
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.R.GetRequestHandler - Invalid page is requested: null
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-02 12:29:44 [http-worker-4] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248720682841400] Request failed with status=CLIENT_ERROR_400_BAD_REQUEST reason=Bad Request: Invalid Request: No such page exists
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-02 12:29:44 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Bad Request: Invalid Request: No such page exists (status=CLIENT_ERROR_400_BAD_REQUEST)
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Response prepared status=200
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Writing response status=200 bodySize=64
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:29:44 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Response sent successfully
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248720681302800] Request completed in 27 ms
+2026-06-02 12:29:44 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:29:44 [http-worker-4] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248720682841400] Request completed in 28 ms
+2026-06-02 12:29:44 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:44 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:57322
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 4
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:44 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-5
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Worker started
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Starting HTTP parsing
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /favicon.ico HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/favicon.ico, version=HTTP/1.1
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/favicon.ico']
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  image
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Parsed request method= 'GET' path= '/favicon.ico' version= 'HTTP/1.1'
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/favicon.ico' to prepare the user response
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/favicon.ico' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Response prepared status=200
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Writing response status=200 bodySize=39374
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:29:44 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Response sent successfully
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248721023027000] Request completed in 23 ms
+2026-06-02 12:29:44 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-06-02 12:29:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:29:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53599
+2026-06-02 12:29:45 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:29:45 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 5
+2026-06-02 12:29:45 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:29:45 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:29:45 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-6
+2026-06-02 12:29:45 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-248721287215000] Worker started
+2026-06-02 12:29:45 [http-worker-6] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-248721287215000] Starting HTTP parsing
+2026-06-02 12:29:45 [http-worker-6] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:30:15 [http-worker-6] WARN  c.o.t.T.b.core.SimpleHttpParser - Client read timeout reached
+2026-06-02 12:30:15 [http-worker-6] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-248721287215000] Request failed with status=CLIENT_ERROR_408_REQUEST_TIMEOUT reason=Request Timeout: Client did not send request in time
+2026-06-02 12:30:15 [http-worker-6] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Request Timeout: Client did not send request in time (status=CLIENT_ERROR_408_REQUEST_TIMEOUT)
+2026-06-02 12:30:15 [http-worker-6] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:30:15 [http-worker-6] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:30:15 [http-worker-6] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:30:15 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-6-248721287215000] Request completed in 30005 ms
+2026-06-02 12:30:15 [http-worker-6] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-6
+2026-06-02 12:30:37 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 12:30:37 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:30:37 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 12:30:37 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:30:37 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 12:30:37 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 12:30:37 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 12:30:37 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 12:30:37 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 12:30:37 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 12:30:37 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:26 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:31:26 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:61152
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Worker started
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Starting HTTP parsing
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/ HTTP/1.1'
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/, version=HTTP/1.1
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/']
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> upgrade-insecure-requests:  1
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  none
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  navigate
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-user:  ?1
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  document
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 17 HTTP headers
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Parsed request method= 'GET' path= '/dummy/home/' version= 'HTTP/1.1'
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/' to prepare the user response
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home'
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:31:26 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:31:26 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:53699
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 1, Queue: 0, Completed: 0
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:31:26 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:26 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-02 12:31:26 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Worker started
+2026-06-02 12:31:26 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Starting HTTP parsing
+2026-06-02 12:31:26 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home' is directory
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\index.html
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Response prepared status=200
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Writing response status=200 bodySize=437
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:31:26 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Response sent successfully
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248822825580500] Request completed in 276 ms
+2026-06-02 12:31:26 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 12:31:26 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/style.css HTTP/1.1'
+2026-06-02 12:31:26 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:31:26 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:31:26 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/style.css, version=HTTP/1.1
+2026-06-02 12:31:26 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/style.css']
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  text/css,*/*;q=0.1
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  style
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Parsed request method= 'GET' path= '/dummy/home/style.css' version= 'HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/style.css' to prepare the user response
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/style.css' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css'
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\style.css
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Response prepared status=200
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Writing response status=200 bodySize=1342
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:31:27 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Response sent successfully
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-248823082750000] Request completed in 86 ms
+2026-06-02 12:31:27 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54819
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 2
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-3
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Worker started
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Starting HTTP parsing
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /dummy/home/script.js HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/dummy/home/script.js, version=HTTP/1.1
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/dummy/home/script.js']
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  script
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Parsed request method= 'GET' path= '/dummy/home/script.js' version= 'HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy/home/script.js' to prepare the user response
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy/home/script.js' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52692
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 1, Queue: 0, Completed: 2
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-4
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248823466985500] Worker started
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248823466985500] Starting HTTP parsing
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/.well-known/appspecific/com.chrome.devtools.json, version=HTTP/1.1
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/.well-known/appspecific/com.chrome.devtools.json']
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  empty
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 11 HTTP headers
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248823466985500] Parsed request method= 'GET' path= '/.well-known/appspecific/com.chrome.devtools.json' version= 'HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/.well-known/appspecific/com.chrome.devtools.json' to prepare the user response
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/.well-known/appspecific/com.chrome.devtools.json' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\.well-known\appspecific\com.chrome.devtools.json'
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js'
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy\home\script.js
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Response prepared status=200
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Writing response status=200 bodySize=64
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:31:27 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Response sent successfully
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-248823451945700] Request completed in 34 ms
+2026-06-02 12:31:27 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: null
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.R.GetRequestHandler - Invalid page is requested: null
+2026-06-02 12:31:27 [http-worker-4] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248823466985500] Request failed with status=CLIENT_ERROR_400_BAD_REQUEST reason=Bad Request: Invalid Request: No such page exists
+2026-06-02 12:31:27 [http-worker-4] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Bad Request: Invalid Request: No such page exists (status=CLIENT_ERROR_400_BAD_REQUEST)
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:31:27 [http-worker-4] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-4-248823466985500] Request completed in 39 ms
+2026-06-02 12:31:27 [http-worker-4] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-4
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:31:27 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:54941
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 4
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:31:27 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-5
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Worker started
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Starting HTTP parsing
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'GET /favicon.ico HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=GET, path=/favicon.ico, version=HTTP/1.1
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: GET
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['GET', '/favicon.ico']
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> pragma:  no-cache
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cache-control:  no-cache
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-platform:  "Windows"
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua:  "Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-ch-ua-mobile:  ?0
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-site:  same-origin
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-mode:  no-cors
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> sec-fetch-dest:  image
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> referer:  http://localhost:2000/dummy/home/
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br, zstd
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-language:  en-US,en;q=0.9
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> cookie: [PROTECTED]
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 16 HTTP headers
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected: null
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Parsed request method= 'GET' path= '/favicon.ico' version= 'HTTP/1.1'
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/favicon.ico' to prepare the user response
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/favicon.ico' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=GET
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Request Path includes the file: 'C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico'
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.R.GetRequestHandler - Resolved path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.R.GetRequestHandler - Serving file: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\favicon.ico
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Response prepared status=200
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Writing response status=200 bodySize=39374
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 12:31:27 [http-worker-5] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Response sent successfully
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-5-248823809978900] Request completed in 27 ms
+2026-06-02 12:31:27 [http-worker-5] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-5
+2026-06-02 12:33:04 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 12:33:04 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:33:04 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 12:33:04 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 12:33:04 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 12:33:04 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 12:33:05 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 12:33:05 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 12:33:05 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 12:33:05 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 12:33:05 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:33:28 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 12:33:28 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59002
+2026-06-02 12:33:28 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 12:33:28 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 12:33:28 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 12:33:28 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248945066928800] Worker started
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248945066928800] Starting HTTP parsing
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /abc HTTP/1.1'
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/abc, version=HTTP/1.1
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/abc']
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  51394ce4-8f90-43a3-8697-04ae399db3e3
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------733415573414399525469900
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248945066928800] Parsed request method= 'POST' path= '/abc' version= 'HTTP/1.1'
+2026-06-02 12:33:28 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/abc' to prepare the user response
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/abc' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\abc'
+2026-06-02 12:33:28 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 12:33:29 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248945066928800] Unhandled exception while processing request
+java.lang.UnsupportedOperationException: POST not implemented
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.handleResponse(HttpConnectionWorker.java:137)
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 12:33:29 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-248945066928800] Request completed in 439 ms
+2026-06-02 12:33:29 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 14:54:44 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 14:54:44 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 14:54:44 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 14:54:44 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 14:54:44 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 14:54:44 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 14:54:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 14:54:45 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 14:54:45 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 14:54:45 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 14:54:45 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 14:55:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 14:55:02 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:52551
+2026-06-02 14:55:02 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 14:55:02 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 14:55:02 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 14:55:02 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-257438284108700] Worker started
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-257438284108700] Starting HTTP parsing
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /abc HTTP/1.1'
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/abc, version=HTTP/1.1
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/abc']
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  b591bc00-c92c-46ce-9051-e3b52e5cc9a9
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------320050463229259890778702
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-257438284108700] Parsed request method= 'POST' path= '/abc' version= 'HTTP/1.1'
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/abc' to prepare the user response
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/abc' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\abc'
+2026-06-02 14:55:02 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 14:55:02 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-257438284108700] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-257438284108700] Request completed in 52 ms
+2026-06-02 14:55:02 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 15:01:22 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 15:01:22 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:01:22 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 15:01:22 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:01:22 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 15:01:22 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 15:01:22 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 15:01:22 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 15:01:22 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 15:01:22 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 15:01:22 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 15:21:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 15:21:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50765
+2026-06-02 15:21:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 15:21:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 15:21:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 15:21:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-259002829543000] Worker started
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-259002829543000] Starting HTTP parsing
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /abc HTTP/1.1'
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/abc, version=HTTP/1.1
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/abc']
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  44ae0d69-f1e8-4d68-8eb0-454cf7c44940
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------837566449102451198810862
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-259002829543000] Parsed request method= 'POST' path= '/abc' version= 'HTTP/1.1'
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/abc' to prepare the user response
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/abc' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\abc'
+2026-06-02 15:21:06 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 15:21:06 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-259002829543000] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-259002829543000] Request completed in 41 ms
+2026-06-02 15:21:06 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 15:23:15 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 15:23:15 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:51623
+2026-06-02 15:23:15 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 15:23:15 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-02 15:23:15 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 15:23:15 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-259131419100300] Worker started
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-259131419100300] Starting HTTP parsing
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy HTTP/1.1'
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  5c2fd530-924c-4b95-a36e-b591b9f08a91
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------189413336262760779661677
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-259131419100300] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 15:23:15 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 15:23:15 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-259131419100300] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-259131419100300] Request completed in 12 ms
+2026-06-02 15:23:15 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-02 15:42:51 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 15:42:51 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:42:51 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 15:42:51 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:42:51 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 15:42:51 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 15:42:51 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 15:42:51 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 15:42:51 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 15:42:51 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 15:42:51 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 15:43:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 15:43:31 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:60537
+2026-06-02 15:43:31 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 15:43:31 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 15:43:31 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 15:43:31 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-260347890926600] Worker started
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-260347890926600] Starting HTTP parsing
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy?name=Buddy&value=no%20values&details=demo%20details HTTP/1.1'
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Pasing Query Parameters from Request Target: ?name=Buddy&value=no%20values&details=demo%20details
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'name' and Value: 'Buddy' to request
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'details' and Value: 'demo details' to request
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'value' and Value: 'no values' to request
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  389451c6-8cce-49ae-a2e9-62bfd1d58cd0
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------289642186822270674724872
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-260347890926600] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Invalid Content-Length provided. Content-Length: null
+2026-06-02 15:43:31 [http-worker-1] WARN  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-260347890926600] Request failed with status=CLIENT_ERROR_411_LENGTH_REQUIRED reason=Length Required: Content-Length required
+2026-06-02 15:43:31 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - Request parsing error: Length Required: Content-Length required (status=CLIENT_ERROR_411_LENGTH_REQUIRED)
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Preparing for HTTP response. 
+2026-06-02 15:43:31 [http-worker-1] DEBUG c.o.t.T.b.pojo.HttpWriteResponse - Adding response body
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.pojo.HttpWriteResponse - Sending response to the end user.
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-260347890926600] Request completed in 42 ms
+2026-06-02 15:43:31 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 15:57:28 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 15:57:28 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:57:28 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 15:57:28 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 15:57:28 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 15:57:28 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 15:57:28 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 15:57:28 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 15:57:28 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 15:57:28 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 15:57:28 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:10:03 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 16:10:03 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56089
+2026-06-02 16:10:03 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 16:10:03 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 16:10:03 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 16:10:03 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-261939875655800] Worker started
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-261939875655800] Starting HTTP parsing
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy?name=Buddy&value=no%20values&details=demo%20details HTTP/1.1'
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Pasing Query Parameters from Request Target: ?name=Buddy&value=no%20values&details=demo%20details
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'name' and Value: 'Buddy' to request
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'details' and Value: 'demo details' to request
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Attaching the Query Parameters Key: 'value' and Value: 'no values' to request
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  9817a2c8-54b3-4d77-953a-8042512a2d45
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------997420951129021616112435
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-261939875655800] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 16:10:03 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 391
+2026-06-02 16:10:03 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-261939875655800] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-261939875655800] Request completed in 66 ms
+2026-06-02 16:10:03 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
+2026-06-02 16:10:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 16:10:54 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:50974
+2026-06-02 16:10:54 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 16:10:54 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 1
+2026-06-02 16:10:54 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 16:10:54 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-2
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-261990807868400] Worker started
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-261990807868400] Starting HTTP parsing
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy HTTP/1.1'
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  c9dab52a-1290-4c4f-8e1e-5e1e31ffd87a
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------481920764142331477029812
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-261990807868400] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 16:10:54 [http-worker-2] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 391
+2026-06-02 16:10:54 [http-worker-2] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-261990807868400] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-2-261990807868400] Request completed in 13 ms
+2026-06-02 16:10:54 [http-worker-2] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-2
+2026-06-02 16:11:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 16:11:06 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:59337
+2026-06-02 16:11:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 16:11:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 2
+2026-06-02 16:11:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 16:11:06 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-3
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-262002488715800] Worker started
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-262002488715800] Starting HTTP parsing
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy HTTP/1.1'
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  e19dd13a-ecf5-411e-89b1-21a5a752be8a
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------987281367389031348497117
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-262002488715800] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 16:11:06 [http-worker-3] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 391
+2026-06-02 16:11:06 [http-worker-3] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-262002488715800] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-3-262002488715800] Request completed in 8 ms
+2026-06-02 16:11:06 [http-worker-3] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-3
+2026-06-02 16:59:16 [main] INFO  c.o.t.T.b.config.ConfigResolver - Validating configuration file. 
+2026-06-02 16:59:16 [main] DEBUG c.o.t.T.b.config.ConfigResolver - Checking for config.json at default program location: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 16:59:16 [main] WARN  c.o.t.T.b.config.ConfigResolver - If config.json ever deleted from this location will never be created automatically. You need to manually added it.
+2026-06-02 16:59:16 [main] INFO  c.o.t.T.b.config.ConfigLoader - Loading configuration file: C:\Users\mabrar\Documents\publicfiles\Testing\config.json
+2026-06-02 16:59:16 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Reading config.json file. 
+2026-06-02 16:59:16 [main] DEBUG c.o.t.T.b.config.ConfigLoader - Configurations: {
+  "host" : "127.0.0.1",
+  "port" : 2000,
+  "threads" : 8,
+  "webRoot" : "file:///C:/Users/mabrar/Documents/publicfiles/Testing/tmp/",
+  "indexFile" : "index.html",
+  "socketTimeout" : 30,
+  "maxRequestSize" : 1048576,
+  "thread" : 8
+}
+2026-06-02 16:59:17 [main] INFO  c.o.t.T.b.core.ServerListener - Server bound successfully on 127.0.0.1:2000
+2026-06-02 16:59:17 [main] INFO  c.o.t.T.b.core.ServerListener - Worker pool initialized with 8 threads
+2026-06-02 16:59:17 [main] INFO  c.o.t.T.b.core.ServerListener - Server startup completed
+2026-06-02 16:59:17 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Acceptor thread started: server-acceptor
+2026-06-02 16:59:17 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:59:38 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Start - User request received.
+2026-06-02 16:59:38 [server-acceptor] INFO  c.o.t.T.b.core.ServerListener - Client connected from 127.0.0.1:56863
+2026-06-02 16:59:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Socket read timeout configured: 30000 ms
+2026-06-02 16:59:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Pool Stats -> Active: 0, Queue: 0, Completed: 0
+2026-06-02 16:59:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Submitting client to worker pool
+2026-06-02 16:59:38 [server-acceptor] DEBUG c.o.t.T.b.core.ServerListener - Waiting for incoming client connection
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Worker started on http-worker-1
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-264915108671500] Worker started
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-264915108671500] Starting HTTP parsing
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Starting HTTP request parsing
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - Incoming request line: 'POST /dummy HTTP/1.1'
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating the length of request line. Length: 3
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - No Query Parameters exists in with Request Target. 
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request -> method=POST, path=/dummy, version=HTTP/1.1
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating request method: POST
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Validating HTTP Version: HTTP/1.1
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.SimpleHttpParser - HTTP request validated successfully ['POST', '/dummy']
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> user-agent:  PostmanRuntime/7.51.1
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept:  */*
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> postman-token:  0a936806-b879-4c73-b12e-317fc97cb4d9
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> host:  localhost:2000
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> accept-encoding:  gzip, deflate, br
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> connection:  keep-alive
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-type:  multipart/form-data; boundary=--------------------------054418500349409559264832
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed request header -> content-length:  391
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Parsed 8 HTTP headers
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Content-Length header detected:  391
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Reading request body (391 bytes)
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.SimpleHttpParser - Read 391 bytes from request body (total=391/391)
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-264915108671500] Parsed request method= 'POST' path= '/dummy' version= 'HTTP/1.1'
+2026-06-02 16:59:38 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Validating the request target: '/dummy' to prepare the user response
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolving target='/dummy' against webRoot='C:\Users\mabrar\Documents\publicfiles\Testing\tmp'
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Resolved file path='C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy'
+2026-06-02 16:59:38 [http-worker-1] DEBUG c.o.t.T.b.core.HttpConnectionWorker - Dispatching request method=POST
+2026-06-02 16:59:39 [http-worker-1] DEBUG c.o.t.T.b.R.PostRequestHandler - Requested file path: C:\Users\mabrar\Documents\publicfiles\Testing\tmp\dummy
+2026-06-02 16:59:39 [http-worker-1] INFO  c.o.t.T.b.R.PostRequestHandler - Body length: 391
+2026-06-02 16:59:39 [http-worker-1] ERROR c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-264915108671500] Unhandled exception while processing request
+java.lang.NullPointerException: Cannot invoke "com.ot.testing.Testing.basicserver.pojo.HttpResponse.getStatus()" because "response" is null
+	at com.ot.testing.Testing.basicserver.core.HttpConnectionWorker.run(HttpConnectionWorker.java:56)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-06-02 16:59:39 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - [http-worker-1-264915108671500] Request completed in 70 ms
+2026-06-02 16:59:39 [http-worker-1] INFO  c.o.t.T.b.core.HttpConnectionWorker - Connection closed - thread: http-worker-1
